@@ -1,0 +1,23 @@
+{
+  "name": "tadqeeq-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tadqeeq pilot: school accounts, moderation, scanning, agent marking, lead approval and Excel export.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "demo": "node --no-warnings scripts/seed-demo.js && AI_PROVIDER=fake node --no-warnings server.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "exceljs": "^4.4.0",
+    "jpeg-js": "^0.4.4",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4"
+  }
+}
