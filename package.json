@@ -6,9 +6,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node --no-warnings server.js",
-    "demo": "node --no-warnings scripts/seed-demo.js && AI_PROVIDER=fake node --no-warnings server.js",
+    "demo": "node --no-warnings scripts/seed-demo.js && NODE_ENV=demo AI_PROVIDER=fake node --no-warnings server.js",
     "test": "node --no-warnings --test tests/*.test.js",
-    "start:demo": "node --no-warnings scripts/seed-demo.js && AI_PROVIDER=fake node --no-warnings server.js"
+    "start:demo": "node --no-warnings scripts/seed-demo.js && NODE_ENV=demo AI_PROVIDER=fake node --no-warnings server.js"
   },
   "engines": {
     "node": ">=22.5"
