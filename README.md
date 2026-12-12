@@ -43,6 +43,12 @@ To start again, delete the `data` folder and run `npm run demo`.
 
 To try the real AI instead of the demo, set `ANTHROPIC_API_KEY` and run `npm start` on a fresh `data` folder; the first visit asks you to create the school and the admin account. Only use invented papers until the school agreement is signed.
 
+## Online demo (Render, free plan)
+
+The free Render service runs `npm run start:demo`: it builds the invented demo school when it starts and uses the simulated AI. The free plan sleeps when nobody uses it and loses its files when it restarts, so the demo school is rebuilt each time and nothing is kept. Use it to show the flow, never for real papers or student data.
+
+For the real pilot, the service needs a paid instance with a persistent disk (set `DATA_DIR` to the disk's path), plus `TADQEEQ_SECRET`, `BASE_URL`, `ANTHROPIC_API_KEY` and `NODE_ENV=production`.
+
 ## Tests
 
 ```
